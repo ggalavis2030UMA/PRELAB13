@@ -4,7 +4,7 @@ class Curso:
         self.nivel = nivel.strip().lower()
         self._inscritos = []
 
-    def inscribir(self, nombre_estudiante: str) -> bool:
+    def inscribir(self, nombre_estudiante):
         nombre_limpio = nombre_estudiante.strip()
         if not nombre_limpio:
             return False
